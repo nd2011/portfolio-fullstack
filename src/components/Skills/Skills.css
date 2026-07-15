@@ -1,0 +1,72 @@
+.skills-section {
+  padding: 6rem 0;
+  position: relative;
+}
+
+.skills-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.skill-category {
+  padding: 2rem;
+  background: rgba(10, 10, 15, 0.8);
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--neon-cyan);
+  font-family: var(--font-code);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.header-line {
+  flex: 1;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, var(--neon-cyan) 0, var(--neon-cyan) 5px, transparent 5px, transparent 10px);
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skill-node {
+  padding: 0.4rem 0.8rem;
+  background: rgba(0, 255, 65, 0.05);
+  border: 1px solid rgba(0, 255, 65, 0.2);
+  color: var(--text-color);
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.skill-node:hover {
+  background: rgba(0, 255, 65, 0.2);
+  border-color: var(--neon-green);
+  color: var(--neon-green);
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+  transform: translateX(3px);
+}
+
+.node-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--neon-purple);
+  box-shadow: 0 0 5px var(--neon-purple);
+}
+
+.skill-node:hover .node-dot {
+  background: var(--neon-cyan);
+  box-shadow: 0 0 8px var(--neon-cyan);
+}

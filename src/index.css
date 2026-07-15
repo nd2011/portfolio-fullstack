@@ -1,0 +1,177 @@
+:root {
+  /* Cyberpunk Palette */
+  --bg-color: #030305;
+  --bg-panel: #0a0a0f;
+  --text-color: #e0e0e0;
+  --text-muted: #8892b0;
+  
+  --neon-green: #00ff41;
+  --neon-cyan: #00f3ff;
+  --neon-purple: #bc13fe;
+  --neon-red: #ff003c;
+  
+  --accent-primary: var(--neon-green);
+  --accent-secondary: var(--neon-cyan);
+
+  /* Borders & Shadows */
+  --cyber-border: 1px solid rgba(0, 255, 65, 0.3);
+  --cyber-shadow: 0 0 10px rgba(0, 255, 65, 0.2), inset 0 0 15px rgba(0, 255, 65, 0.1);
+
+  /* Typography */
+  --font-primary: 'Share Tech Mono', monospace;
+  --font-heading: 'Rajdhani', sans-serif;
+  --font-code: 'Fira Code', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-primary);
+  overflow-x: hidden;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  background-image: 
+    linear-gradient(rgba(0, 255, 65, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 65, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+/* CRT Scanline Effect */
+body::after {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 999;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Utility Classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.cyber-panel {
+  background: var(--bg-panel);
+  border: var(--cyber-border);
+  box-shadow: var(--cyber-shadow);
+  position: relative;
+}
+
+/* Cyberpunk Corner Cuts */
+.cyber-panel::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  border-top: 2px solid var(--accent-primary);
+  border-left: 2px solid var(--accent-primary);
+  width: 15px; height: 15px;
+}
+.cyber-panel::after {
+  content: '';
+  position: absolute;
+  bottom: 0; right: 0;
+  border-bottom: 2px solid var(--accent-primary);
+  border-right: 2px solid var(--accent-primary);
+  width: 15px; height: 15px;
+}
+
+.text-glitch {
+  position: relative;
+  color: var(--text-color);
+  text-shadow: 0 0 5px var(--accent-primary);
+}
+
+.text-glitch::before, .text-glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.text-glitch::before {
+  left: 2px;
+  text-shadow: -2px 0 var(--neon-red);
+  clip: rect(24px, 550px, 90px, 0);
+  animation: glitch-anim 3s infinite linear alternate-reverse;
+}
+.text-glitch::after {
+  left: -2px;
+  text-shadow: -2px 0 var(--neon-cyan);
+  clip: rect(85px, 550px, 140px, 0);
+  animation: glitch-anim 2s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-anim {
+  0% { clip: rect(23px, 9999px, 83px, 0); }
+  20% { clip: rect(61px, 9999px, 58px, 0); }
+  40% { clip: rect(100px, 9999px, 90px, 0); }
+  60% { clip: rect(15px, 9999px, 89px, 0); }
+  80% { clip: rect(78px, 9999px, 20px, 0); }
+  100% { clip: rect(4px, 9999px, 9px, 0); }
+}
+
+.btn-cyber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 2rem;
+  background: transparent;
+  color: var(--accent-primary);
+  border: 1px solid var(--accent-primary);
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-cyber:hover {
+  background: var(--accent-primary);
+  color: #000;
+  box-shadow: 0 0 15px var(--accent-primary);
+}
+
+.section-padding {
+  padding: 8rem 0;
+}
+
+.section-title {
+  font-size: 3.5rem;
+  text-align: center;
+  margin-bottom: 4rem;
+  color: var(--accent-primary);
+  text-shadow: 0 0 10px rgba(0,255,65,0.5);
+}
