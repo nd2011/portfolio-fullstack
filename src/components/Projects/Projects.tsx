@@ -8,43 +8,43 @@ gsap.registerPlugin(ScrollTrigger);
 const projectsData = [
   {
     id: 1,
-    title: 'Douyin VietDub',
-    desc: 'Nền tảng full-stack microservices tự động hóa quy trình dịch thuật và lồng tiếng AI cho video. Tích hợp quản lý người dùng, pipeline xử lý video, và thông báo realtime.',
-    tags: ['Java Spring Boot', 'React', 'MySQL', 'Docker', 'RabbitMQ'],
-    icon: '🎙️',
-    image: '/projects/douyin.png',
-    sourceUrl: '#',
-    demoUrl: '#'
+    title: 'VideoCut Studio',
+    desc: 'Trình chỉnh sửa Video/Audio NLE đa luồng trên Web (kiểu CapCut): multi-track timeline, 2px waveform, AI silence cut, IndexedDB offline. Backend Python tích hợp async render queue, FFmpeg concat, bảo mật CSRF/SSRF và Playwright E2E tests.',
+    tags: ['Python', 'FFmpeg', 'IndexedDB', 'Playwright', 'Docker', 'Security'],
+    icon: '🎬',
+    image: '',
+    sourceUrl: 'https://github.com/nd2011/videocut',
+    demoUrl: 'https://videocut.onrender.com/'
   },
   {
     id: 2,
-    title: 'Flexicore',
-    desc: 'Nền tảng cung cấp bộ sưu tập template website và giải pháp số đa ngành nghề. Hỗ trợ tìm kiếm thông minh, phân loại danh mục và giao diện Sáng/Tối.',
-    tags: ['React', 'UI/UX', 'SEO', 'Responsive'],
-    icon: '💻',
-    image: '/projects/flexicore.png',
-    sourceUrl: '#',
-    demoUrl: 'https://flexicore.vercel.app/'
+    title: 'MovieLegend HRM',
+    desc: 'Hệ thống quản trị nhân sự & quy trình doanh nghiệp (Web & Mobile): phân quyền RBAC chi tiết (Admin, HR, Kế toán, Leader), socket realtime, báo cáo công việc hàng ngày, luồng duyệt đơn từ & email automation.',
+    tags: ['Fullstack', 'RBAC', 'Socket Realtime', 'Database Migration', 'Mobile'],
+    icon: '🏢',
+    image: '',
+    sourceUrl: 'https://github.com/movielegend/movielegend-hrm',
+    demoUrl: 'https://movielegend-hrm-web.vercel.app/'
   },
   {
     id: 3,
-    title: 'Foodwagon',
-    desc: 'Ứng dụng web đặt đồ ăn trực tuyến kết nối người dùng với các nhà hàng xung quanh. Hỗ trợ tìm kiếm theo vị trí và chọn phương thức giao/nhận hàng.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'Responsive'],
-    icon: '🍔',
-    image: '/projects/foodwagon.png',
-    sourceUrl: '#',
-    demoUrl: 'https://technext.github.io/foodwagon/v1.0.0/index.html'
+    title: 'MovieLegend Storefront (MLGD)',
+    desc: 'Website thương mại điện tử & trưng bày sản phẩm tương tác: 3D orbit carousel, 3D throw distance simulator, tối ưu hiệu năng (CLS, lazy-load) và Technical SEO (dynamic sitemap, FAQPage schema, GA4).',
+    tags: ['React', 'TypeScript', 'Technical SEO', '3D UI', 'GA4'],
+    icon: '📽️',
+    image: '',
+    sourceUrl: 'https://github.com/nd2011/mlgd',
+    demoUrl: 'https://mlgd-1b44-2d28fl6xy-namduong.vercel.app'
   },
   {
     id: 4,
-    title: 'Employee Management (ERP)',
-    desc: 'Nền tảng quản lý nhân sự & ERP toàn diện với tính năng quản lý tiến độ dự án, luồng chấm công thông minh và tối ưu hóa phân quyền phòng ban.',
-    tags: ['React', 'Node.js', 'MongoDB', 'Vite'],
-    icon: '🏢',
-    image: '/projects/erp.png',
-    sourceUrl: '#',
-    demoUrl: 'https://employeemm.vercel.app/'
+    title: 'MovieLegend Admin CMS',
+    desc: 'Hệ thống CMS quản trị sản phẩm, trung tâm bảo hành (Warranty Center), xuất Excel hàng loạt, studio in tem decal QR/Barcode và trình chỉnh sửa banner có live phone viewfinder.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Cloudinary', 'QR/Excel'],
+    icon: '⚙️',
+    image: '',
+    sourceUrl: 'https://github.com/nd2011/movielegendadmin',
+    demoUrl: 'https://movielegendadmin-xn9j99ool-namduong.vercel.app'
   },
   {
     id: 5,

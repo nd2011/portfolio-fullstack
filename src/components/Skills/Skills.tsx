@@ -8,23 +8,23 @@ gsap.registerPlugin(ScrollTrigger);
 const skillCategories = [
   {
     title: 'CORE_BACKEND',
-    skills: ['Java', 'Spring Boot', 'Node.js', 'Express', 'MySQL', 'MongoDB', 'Mongoose', 'RESTful API', 'OOP']
+    skills: ['Python', 'Java', 'Spring Boot', 'Node.js', 'Express', 'MySQL', 'MongoDB', 'Socket Realtime', 'RESTful API', 'RBAC & Security']
   },
   {
     title: 'CORE_FRONTEND',
-    skills: ['React', 'React Native', 'Next.js', 'TypeScript', 'Tailwind CSS']
+    skills: ['React', 'React Native', 'Next.js', 'TypeScript', 'Tailwind CSS', 'IndexedDB', 'Technical SEO']
   },
   {
     title: 'UI_ENGINEERING',
     skills: ['GSAP', 'Framer Motion', 'Three.js', 'WebGL', 'CSS Shaders', 'Smooth Scroll']
   },
   {
-    title: 'AI_DATA',
-    skills: ['RAG', 'Gemini API', 'LLMs', 'Machine Learning Data']
+    title: 'TESTING_DEVOPS',
+    skills: ['Playwright E2E', 'Docker', 'FFmpeg', 'Git Workflow', 'Vercel / Render']
   },
   {
     title: 'SYSTEM_PRODUCT',
-    skills: ['System Design', 'ERD', 'PRD', 'Data Labeling Workflows', 'Quality Control (QC)', 'Team Leadership', 'Product Lifecycle']
+    skills: ['System Design', 'ERD', 'PRD', 'Quality Control (QC)', 'Product Lifecycle']
   }
 ];
 
