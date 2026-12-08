@@ -48,6 +48,26 @@ const projectsData = [
   },
   {
     id: 5,
+    title: 'MovieLegend Landing Page',
+    desc: 'Landing page giới thiệu giải pháp & sản phẩm MovieLegend tối ưu chuyển đổi (CRO), responsive mượt mà trên mọi thiết bị và tích hợp điều hướng mua hàng nhanh.',
+    tags: ['React', 'TypeScript', 'UI/UX', 'CRO', 'Responsive'],
+    icon: '🚀',
+    image: '/projects/landing.png',
+    sourceUrl: '#',
+    demoUrl: 'https://movilegend-landingpage-nine.vercel.app/'
+  },
+  {
+    id: 6,
+    title: 'MovieLegend HR Portal',
+    desc: 'Cổng thông tin tuyển dụng & nhân sự MovieLegend, hỗ trợ tra cứu vị trí ứng tuyển, tin tức nội bộ và quy trình kết nối ứng viên.',
+    tags: ['React', 'TypeScript', 'HR Portal', 'UI/UX'],
+    icon: '👥',
+    image: '/projects/hr.png',
+    sourceUrl: '#',
+    demoUrl: 'https://movielegend-hr.vercel.app/'
+  },
+  {
+    id: 7,
     title: 'Canon Camera 3D Experience',
     desc: 'Trang web giới thiệu sản phẩm máy ảnh Canon với trải nghiệm 3D tương tác chân thực (Always shoot like a Pro).',
     tags: ['WebGL', 'Three.js', 'React', 'GSAP'],
@@ -57,7 +77,7 @@ const projectsData = [
     demoUrl: 'https://camera-webgi.vercel.app/'
   },
   {
-    id: 6,
+    id: 8,
     title: 'Mini Core Banking Simulation',
     desc: 'Hệ thống mô phỏng core banking mini với tính năng mở tài khoản, chuyển tiền (ghi nhận sổ cái kép). Tích hợp JWT, idempotency keys, hold/freeze balance và API RESTful.',
     tags: ['Java 17', 'Spring Boot', 'MySQL', 'Hibernate', 'Flyway'],
