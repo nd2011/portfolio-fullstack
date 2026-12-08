@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="180" height="450" fill="#0f1523" stroke="#1e293b"/>
+  <text x="24" y="36" fill="#00f0ff" font-family="monospace" font-size="14" font-weight="bold">MOVIELEGEND HRM</text>
+  <rect x="16" y="64" width="148" height="32" rx="6" fill="#1e293b" stroke="#00f0ff" stroke-opacity="0.5"/>
+  <text x="32" y="84" fill="#f8fafc" font-family="monospace" font-size="12">Dashboard</text>
+  <text x="32" y="124" fill="#94a3b8" font-family="monospace" font-size="12">Attendance (Live)</text>
+  <text x="32" y="160" fill="#94a3b8" font-family="monospace" font-size="12">Requests &amp; VAT</text>
+  <text x="32" y="196" fill="#94a3b8" font-family="monospace" font-size="12">Daily Reports</text>
+  <text x="32" y="232" fill="#94a3b8" font-family="monospace" font-size="12">RBAC Permissions</text>
+  <!-- Top Cards -->
+  <rect x="204" y="28" width="180" height="90" rx="8" fill="#131b2e" stroke="#1e293b"/>
+  <text x="220" y="54" fill="#94a3b8" font-family="monospace" font-size="11">ACTIVE_STAFF</text>
+  <text x="220" y="92" fill="#00f0ff" font-family="monospace" font-size="26" font-weight="bold">128</text>
+  <rect x="400" y="28" width="180" height="90" rx="8" fill="#131b2e" stroke="#1e293b"/>
+  <text x="416" y="54" fill="#94a3b8" font-family="monospace" font-size="11">PENDING_APPROVALS</text>
+  <text x="416" y="92" fill="#a855f7" font-family="monospace" font-size="26" font-weight="bold">14</text>
+  <rect x="596" y="28" width="180" height="90" rx="8" fill="#131b2e" stroke="#1e293b"/>
+  <text x="612" y="54" fill="#94a3b8" font-family="monospace" font-size="11">SOCKET_SYNC</text>
+  <text x="612" y="92" fill="#10b981" font-family="monospace" font-size="20" font-weight="bold">REALTIME</text>
+  <!-- Table -->
+  <rect x="204" y="140" width="572" height="282" rx="8" fill="#131b2e" stroke="#1e293b"/>
+  <text x="224" y="170" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="bold">APPROVAL_QUEUE (HR / ACCOUNTANT / LEADER)</text>
+  <line x1="204" y1="186" x2="776" y2="186" stroke="#1e293b"/>
+  <rect x="224" y="204" width="532" height="44" rx="6" fill="#0f172a"/>
+  <text x="240" y="231" fill="#e2e8f0" font-family="monospace" font-size="12">#REQ-402 | Mua sam thiet bi (VAT) | HR</text>
+  <rect x="660" y="214" width="80" height="24" rx="4" fill="#10b981" fill-opacity="0.2" stroke="#10b981"/>
+  <text x="700" y="230" fill="#10b981" font-family="monospace" font-size="11" text-anchor="middle">APPROVED</text>
+  <rect x="224" y="262" width="532" height="44" rx="6" fill="#0f172a"/>
+  <text x="240" y="289" fill="#e2e8f0" font-family="monospace" font-size="12">#REQ-403 | Bao cao ca Live (300m) | Ke toan</text>
+  <rect x="660" y="272" width="80" height="24" rx="4" fill="#00f0ff" fill-opacity="0.2" stroke="#00f0ff"/>
+  <text x="700" y="288" fill="#00f0ff" font-family="monospace" font-size="11" text-anchor="middle">VERIFIED</text>
+  <rect x="224" y="320" width="532" height="44" rx="6" fill="#0f172a"/>
+  <text x="240" y="347" fill="#e2e8f0" font-family="monospace" font-size="12">#REQ-404 | Batch Approve Tasks | Leader</text>
+  <rect x="660" y="330" width="80" height="24" rx="4" fill="#a855f7" fill-opacity="0.2" stroke="#a855f7"/>
+  <text x="700" y="346" fill="#a855f7" font-family="monospace" font-size="11" text-anchor="middle">SYNCED</text>
+</svg>

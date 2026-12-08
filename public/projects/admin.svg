@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#131a2c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <text x="36" y="40" fill="#00f0ff" font-family="monospace" font-size="15" font-weight="bold">MOVIELEGEND ADMIN CMS</text>
+  <rect x="610" y="20" width="154" height="28" rx="6" fill="#1e293b" stroke="#00f0ff"/>
+  <text x="687" y="38" fill="#00f0ff" font-family="monospace" font-size="11" text-anchor="middle">EXPORT EXCEL ZIP</text>
+  <!-- Left: Warranty & Serials -->
+  <rect x="36" y="68" width="440" height="346" rx="10" fill="#111827" stroke="#1e293b"/>
+  <text x="56" y="98" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="bold">WARRANTY_CENTER &amp; SERIALS</text>
+  <rect x="56" y="118" width="400" height="40" rx="6" fill="#0f172a"/>
+  <text x="72" y="142" fill="#e2e8f0" font-family="monospace" font-size="12">SN-2026-0091 | In-Stock | Active</text>
+  <rect x="56" y="170" width="400" height="40" rx="6" fill="#0f172a"/>
+  <text x="72" y="194" fill="#e2e8f0" font-family="monospace" font-size="12">SN-2026-0092 | Warranty | History (2)</text>
+  <rect x="56" y="222" width="400" height="40" rx="6" fill="#0f172a"/>
+  <text x="72" y="246" fill="#e2e8f0" font-family="monospace" font-size="12">PRODUCTS_HERO | Cloudinary Synced</text>
+  <rect x="56" y="286" width="400" height="104" rx="8" fill="#090d16" stroke="#334155"/>
+  <text x="76" y="316" fill="#00f0ff" font-family="monospace" font-size="12">DECAL_PRINT_STUDIO (QR / BARCODE)</text>
+  <rect x="76" y="334" width="44" height="44" fill="#f8fafc"/>
+  <rect x="82" y="340" width="14" height="14" fill="#090d16"/>
+  <rect x="100" y="358" width="14" height="14" fill="#090d16"/>
+  <text x="140" y="352" fill="#94a3b8" font-family="monospace" font-size="11">Size Preset: 50x30mm · Zoom 100%</text>
+  <text x="140" y="372" fill="#10b981" font-family="monospace" font-size="11">Batch Print Ready</text>
+  <!-- Right: Live Phone Viewfinder -->
+  <rect x="504" y="68" width="260" height="346" rx="24" fill="#090d16" stroke="#00f0ff" stroke-width="2"/>
+  <rect x="594" y="82" width="80" height="8" rx="4" fill="#1e293b"/>
+  <text x="634" y="124" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">LIVE PHONE VIEWFINDER</text>
+  <rect x="528" y="144" width="212" height="130" rx="8" fill="#1e293b" stroke="#a855f7"/>
+  <text x="634" y="214" fill="#f8fafc" font-family="monospace" font-size="12" text-anchor="middle">Mobile Focal Framing</text>
+  <rect x="528" y="294" width="212" height="90" rx="8" fill="#111827"/>
+  <text x="634" y="344" fill="#00f0ff" font-family="monospace" font-size="12" text-anchor="middle">Banner Studio Preview</text>
+</svg>

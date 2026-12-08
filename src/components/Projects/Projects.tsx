@@ -12,7 +12,7 @@ const projectsData = [
     desc: 'Trình chỉnh sửa Video/Audio NLE đa luồng trên Web (kiểu CapCut): multi-track timeline, 2px waveform, AI silence cut, IndexedDB offline. Backend Python tích hợp async render queue, FFmpeg concat, bảo mật CSRF/SSRF và Playwright E2E tests.',
     tags: ['Python', 'FFmpeg', 'IndexedDB', 'Playwright', 'Docker', 'Security'],
     icon: '🎬',
-    image: '',
+    image: '/projects/videocut.svg',
     sourceUrl: 'https://github.com/nd2011/videocut',
     demoUrl: 'https://videocut.onrender.com/'
   },
@@ -22,7 +22,7 @@ const projectsData = [
     desc: 'Hệ thống quản trị nhân sự & quy trình doanh nghiệp (Web & Mobile): phân quyền RBAC chi tiết (Admin, HR, Kế toán, Leader), socket realtime, báo cáo công việc hàng ngày, luồng duyệt đơn từ & email automation.',
     tags: ['Fullstack', 'RBAC', 'Socket Realtime', 'Database Migration', 'Mobile'],
     icon: '🏢',
-    image: '',
+    image: '/projects/hrm.svg',
     sourceUrl: 'https://github.com/movielegend/movielegend-hrm',
     demoUrl: 'https://movielegend-hrm-web.vercel.app/'
   },
@@ -32,7 +32,7 @@ const projectsData = [
     desc: 'Website thương mại điện tử & trưng bày sản phẩm tương tác: 3D orbit carousel, 3D throw distance simulator, tối ưu hiệu năng (CLS, lazy-load) và Technical SEO (dynamic sitemap, FAQPage schema, GA4).',
     tags: ['React', 'TypeScript', 'Technical SEO', '3D UI', 'GA4'],
     icon: '📽️',
-    image: '',
+    image: '/projects/mlgd.svg',
     sourceUrl: 'https://github.com/nd2011/mlgd',
     demoUrl: 'https://mlgd-1b44-2d28fl6xy-namduong.vercel.app'
   },
@@ -42,7 +42,7 @@ const projectsData = [
     desc: 'Hệ thống CMS quản trị sản phẩm, trung tâm bảo hành (Warranty Center), xuất Excel hàng loạt, studio in tem decal QR/Barcode và trình chỉnh sửa banner có live phone viewfinder.',
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Cloudinary', 'QR/Excel'],
     icon: '⚙️',
-    image: '',
+    image: '/projects/admin.svg',
     sourceUrl: 'https://github.com/nd2011/movielegendadmin',
     demoUrl: 'https://movielegendadmin-xn9j99ool-namduong.vercel.app'
   },
