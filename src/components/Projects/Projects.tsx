@@ -32,7 +32,7 @@ const projectsData = [
     desc: 'Website thương mại điện tử & trưng bày sản phẩm tương tác: 3D orbit carousel, 3D throw distance simulator, tối ưu hiệu năng (CLS, lazy-load) và Technical SEO (dynamic sitemap, FAQPage schema, GA4).',
     tags: ['React', 'TypeScript', 'Technical SEO', '3D UI', 'GA4'],
     icon: '📽️',
-    image: '/projects/mlgd.png',
+    image: '/projects/mlgd.jpg',
     sourceUrl: 'https://github.com/nd2011/mlgd',
     demoUrl: 'https://mlgd-1b44-2d28fl6xy-namduong.vercel.app'
   },
@@ -42,7 +42,7 @@ const projectsData = [
     desc: 'Hệ thống CMS quản trị sản phẩm, trung tâm bảo hành (Warranty Center), xuất Excel hàng loạt, studio in tem decal QR/Barcode và trình chỉnh sửa banner có live phone viewfinder.',
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Cloudinary', 'QR/Excel'],
     icon: '⚙️',
-    image: '/projects/admin.png',
+    image: '/projects/admin.jpg',
     sourceUrl: 'https://github.com/nd2011/movielegendadmin',
     demoUrl: 'https://movielegendadmin-xn9j99ool-namduong.vercel.app'
   },
