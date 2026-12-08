@@ -37,14 +37,14 @@ export default function Hero() {
         <div className="hero-content">
           <div className="system-status">
             <span className="blink-dot"></span>
-            SYSTEM.READY // USER_AUTH_SUCCESS
+            SYSTEM.ONLINE // OPEN_TO_WORK · FULLSTACK
           </div>
           
           <h1 className="hero-title text-glitch" data-text="Đoàn Nam Dương">
             Đoàn Nam Dương
           </h1>
           <h2 className="hero-subtitle">
-            &gt; <span className="highlight-cyan">Fullstack Software Engineer</span>
+            &gt; <span className="highlight-cyan">Junior Fullstack Engineer</span>
           </h2>
           
           <div className="terminal-box cyber-panel">
@@ -53,7 +53,7 @@ export default function Hero() {
             </div>
             <div className="terminal-body">
               <p className="typing-text">
-                A results-driven Fullstack Software Engineer specialized in <span className="highlight">Java/Spring Boot</span> and <span className="highlight">React</span>, with an evidence-based approach to software delivery. Rather than just typing code or clearing tickets, I focus on end-to-end system optimization from UI state to backend architecture (Concurrency, Transaction Management, Database Performance) while efficiently leveraging AI Coding Agents. Strongly committed to product quality by transforming complex technical challenges into automated test suites to ensure production reliability.
+                Junior Fullstack Engineer tập trung vào xây dựng sản phẩm chạy thật (production) từ đầu đến cuối: <span className="highlight">React / TypeScript</span> (3D UI, tối ưu hiệu năng, Technical SEO) kết hợp <span className="highlight">Python / Node.js / Java</span> (async render queue, RBAC, Socket Realtime, bảo mật CSRF/SSRF). Luôn ưu tiên chất lượng hệ thống với <span className="highlight">Playwright E2E</span> và Docker.
               </p>
             </div>
           </div>
@@ -62,6 +62,9 @@ export default function Hero() {
             <a href="#projects" className="btn-cyber">
               [ EXECUTE: View_Projects ]
             </a>
+            <a href="#contact" className="btn-cyber" style={{ marginLeft: '1rem' }}>
+              [ CONTACT_ME ]
+            </a>
           </div>
         </div>
 
@@ -69,18 +72,18 @@ export default function Hero() {
         <div className="hero-visuals">
           <div className="hacker-stats cyber-panel">
             <div className="stat-row">
-              <span className="label">SYS_MEM</span>
-              <span className="value">98.5%</span>
-              <div className="bar"><div className="fill" style={{width: '98.5%'}}></div></div>
+              <span className="label">PRODUCTION_APPS</span>
+              <span className="value">4+ Live</span>
+              <div className="bar"><div className="fill" style={{width: '92%'}}></div></div>
             </div>
             <div className="stat-row">
-              <span className="label">CPU_LOAD</span>
-              <span className="value">42.0%</span>
-              <div className="bar"><div className="fill" style={{width: '42%', background: 'var(--neon-cyan)'}}></div></div>
+              <span className="label">CORE_STACK</span>
+              <span className="value">React · TS · Python</span>
+              <div className="bar"><div className="fill" style={{width: '88%', background: 'var(--neon-cyan)'}}></div></div>
             </div>
             <div className="stat-row">
-              <span className="label">NET_UPLINK</span>
-              <span className="value">OPTIMAL</span>
+              <span className="label">QA_&_SECURITY</span>
+              <span className="value">Playwright · RBAC</span>
             </div>
           </div>
           <div className="cyber-circle">
